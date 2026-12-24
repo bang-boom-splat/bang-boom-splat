@@ -5,7 +5,7 @@
 
 (i dont support any other type of -cest)
 
-ㅤㅤㅤㅤㅤㅤ[tumbla](https://www.tumblr.com/unpaidworm?source=share) ㅤㅤ[pintereh](https://pin.it/1M6VM6p45)
+ㅤㅤㅤ[tumbla](https://www.tumblr.com/unpaidworm?source=share) ㅤ[pintereh](https://pin.it/1M6VM6p45)ㅤ[prns.cc](https://pronouns.cc/@mortedd)
 
 <details>
   <summary>ptㅤㅤinfo</summary>
