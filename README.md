@@ -3,13 +3,17 @@
 
 
 <details>
-  <summary>ptㅤㅤinfo</summary>
+  <summary>❀ㅤㅤptㅤㅤinfo</summary>
   
-~ usually at ew or bakery area
-  
-~ acceptant of c+h, w2i, boops, etc.
-
-~ im pretty friendly and approacjable :^)
+* **areas i'm usually in:**
+  * EW area
+  * Bakery
+  * Island
+* **im okay with:**
+  * c+h, boops or kisses
+  * general int or w2i
+  * inspo (if asked)
+  * friend requests
   
 </details>
 
